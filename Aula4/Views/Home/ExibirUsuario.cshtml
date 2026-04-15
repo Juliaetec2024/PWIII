@@ -1,0 +1,11 @@
+﻿@model Aula4.Models.Usuario;
+@{
+    ViewData["Title"] = "Dados da Empresa";
+}
+
+<div class="text-center">
+    <p>Empresa: @Html.DisplayFor(model => model.Empresa)</p>
+    <p>Setor: @Html.DisplayFor(model => model.Setor)</p>
+    <p>Cidade: @Html.DisplayFor(model => model.Cidade)</p>
+    <p>Estado: @Html.DisplayFor(model => model.Estado)</p>
+</div>
